@@ -7,11 +7,11 @@ Spotify Wrapped 2026 introduced *Audio Twin*: it tells you the country, age and 
 **Find My Audio Twin** closes that gap, in two ways:
 
 1. **Audio Twin:** both twins enter what their Wrapped showed them; when the two descriptions mirror each other, they are matched and can chat anonymously under random nicknames.
-2. **Music twin in Turkey:** upload your Wrapped "Top artists & songs" screen. It is read on your phone (OCR, never uploaded), scored against everyone in Turkey, and you see your closest matches with a % score. A chat opens only when both people ask for it.
+2. **Music twin, worldwide:** upload your Wrapped "Top artists & songs" screen. It is read on your phone (OCR, never uploaded), scored against everyone on the site, and you see your closest matches anywhere in the world with a % score. A chat opens only when both people ask for it.
 
 <p>
   <img src="screenshots/0-home.png" width="240" alt="Home">
-  <img src="screenshots/4-turkey-matches.png" width="240" alt="Music twins in Turkey with match scores">
+  <img src="screenshots/4-music-twin-matches.png" width="240" alt="Closest music twins with match scores">
 </p>
 <p>
   <img src="screenshots/1-form-en.png" width="240" alt="Sign-up form">
@@ -27,7 +27,7 @@ Spotify Wrapped 2026 introduced *Audio Twin*: it tells you the country, age and 
 - **Similarity score:** rank-weighted shared artists (60%), shared songs (20%), genre (10%) and minutes listened (10%), computed in Postgres.
 - **Mutual opt-in chat, block & report:** chats open only when both sides want it; blocking deletes the chat and hides both people from each other.
 - **Real-time chat** with spam rate-limiting and a one-tap "delete all my data".
-- **10 languages** (EN, TR, DE, ES, FR, IT, PT, NL, PL, AR incl. right-to-left), picked automatically from the browser; country names localised via the browser's Intl API.
+- **10 languages for every feature** (EN, TR, DE, ES, FR, IT, PT, NL, PL, AR incl. right-to-left), picked automatically from the browser; country names localised via the browser's Intl API.
 - **18+ only**, matching Spotify's own eligibility rule for Audio Twin.
 
 ## Tech
