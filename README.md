@@ -4,8 +4,15 @@
 
 Spotify Wrapped 2026 introduced *Audio Twin*: it tells you the country, age and star sign of the listener whose taste is closest to yours, plus two artists you both love. It never lets you actually meet them.
 
-**Find My Audio Twin** closes that gap. Both twins enter what their Wrapped showed them; when the two descriptions mirror each other, they are matched and can chat anonymously under random nicknames.
+**Find My Audio Twin** closes that gap, in two ways:
 
+1. **Audio Twin:** both twins enter what their Wrapped showed them; when the two descriptions mirror each other, they are matched and can chat anonymously under random nicknames.
+2. **Music twin in Turkey:** upload your Wrapped "Top artists & songs" screen. It is read on your phone (OCR, never uploaded), scored against everyone in Turkey, and you see your closest matches with a % score. A chat opens only when both people ask for it.
+
+<p>
+  <img src="screenshots/0-home.png" width="240" alt="Home">
+  <img src="screenshots/4-turkey-matches.png" width="240" alt="Music twins in Turkey with match scores">
+</p>
 <p>
   <img src="screenshots/1-form-en.png" width="240" alt="Sign-up form">
   <img src="screenshots/2-waiting.png" width="240" alt="Waiting for your twin">
@@ -16,6 +23,9 @@ Spotify Wrapped 2026 introduced *Audio Twin*: it tells you the country, age and 
 
 - **Mutual matching:** A's "me" must equal B's "twin" and vice versa, and both must name the same two shared artists (order, case, spacing and accents ignored; works in any script).
 - **Anonymous by design:** no sign-up, no email. Every visitor gets an anonymous session and a server-generated nickname. Nobody can read anyone else's entry; only matched pairs can see each other's messages.
+- **Screenshot reading in the browser:** Tesseract.js reads the Wrapped screen on-device; only the extracted artists, songs, genre and minutes are stored.
+- **Similarity score:** rank-weighted shared artists (60%), shared songs (20%), genre (10%) and minutes listened (10%), computed in Postgres.
+- **Mutual opt-in chat, block & report:** chats open only when both sides want it; blocking deletes the chat and hides both people from each other.
 - **Real-time chat** with spam rate-limiting and a one-tap "delete all my data".
 - **10 languages** (EN, TR, DE, ES, FR, IT, PT, NL, PL, AR incl. right-to-left), picked automatically from the browser; country names localised via the browser's Intl API.
 - **18+ only**, matching Spotify's own eligibility rule for Audio Twin.
@@ -24,7 +34,7 @@ Spotify Wrapped 2026 introduced *Audio Twin*: it tells you the country, age and 
 
 | Layer | Choice |
 |---|---|
-| Frontend | Single-file vanilla HTML/CSS/JS, mobile-first |
+| Frontend | Single-file vanilla HTML/CSS/JS, mobile-first; Tesseract.js for on-device OCR |
 | Backend | Supabase (Postgres, anonymous auth, Realtime) |
 | Security | Row Level Security, `SECURITY DEFINER` RPCs for matching, no direct table access to entries |
 | Hosting | Netlify, deployed on every push |
