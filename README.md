@@ -10,13 +10,13 @@ Spotify Wrapped 2026 introduced *Audio Twin*: it tells you the country, age and 
 2. **Music twin, worldwide:** upload your Wrapped "Top artists & songs" screen. It is read on your phone (OCR, never uploaded), scored against everyone on the site, and you see your closest matches anywhere in the world with a % score. A chat opens only when both people ask for it.
 
 <p>
-  <img src="screenshots/0-home.png" width="240" alt="Home">
-  <img src="screenshots/4-music-twin-matches.png" width="240" alt="Closest music twins with match scores">
+  <img src="screenshots/0-home-v2.png" width="240" alt="Home">
+  <img src="screenshots/4-music-twin-matches-v2.png" width="240" alt="Closest music twins with match scores">
 </p>
 <p>
-  <img src="screenshots/1-form-en.png" width="240" alt="Sign-up form">
-  <img src="screenshots/2-waiting.png" width="240" alt="Waiting for your twin">
-  <img src="screenshots/3-chat.png" width="240" alt="Anonymous chat">
+  <img src="screenshots/1-form-en-v2.png" width="240" alt="Sign-up form">
+  <img src="screenshots/2-waiting-v2.png" width="240" alt="Waiting for your twin">
+  <img src="screenshots/3-chat-v2.png" width="240" alt="Anonymous chat">
 </p>
 
 ## Highlights
